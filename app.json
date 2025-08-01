@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "rn-navigation-demo",
-    "slug": "rn-navigation-demo",
+    "name": "telus_rewards_expo",
+    "slug": "telus_rewards_expo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
